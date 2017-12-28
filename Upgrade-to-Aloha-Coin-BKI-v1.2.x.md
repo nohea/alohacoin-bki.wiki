@@ -19,11 +19,11 @@ Pick the appropriate software for your computer:
 
 sha256sum 
 
-`e227116f399da8dfc13b7b4ab83da7f6a00c7f836a212bd23ab8a56a495aa8bd  linux/alohacoinbki-qt`
-`679fbdc4829d8a9001073d9e82469815734f47a7353500693dd0ce315cb1c6f8  linux/alohacoinbkid`
-`950c38b218ca5f30d2e765ad24c7f0a5c1e3f25395e79208ecfc93bcfb9bc8c9  mac/AlohaCoinBKI-Qt.dmg`
+`320f1f4799d8633d3c39cde80e8c1466e718055613a97d9166533a22baf4872c  linux/alohacoinbki-qt`
+`4538fa115cd3e9be19fe8939f91f01cc313d67426c67745cf81db286f58ca69b  linux/alohacoinbkid`
+`057530da2b47f0fd75bed91d9349f640b437c788226b22a8c88f6ba888918f88  mac/AlohaCoinBKI-Qt.dmg`
 `795f73df3fb5f0ede056ae3e1eadcdbbd931e0aabf3650fabb34c2245de14e22  mac/alohacoinbkid`
-`e4b709667d8c28412c1de7e83ae59bb904c034521cc5d6a5344dba2e6e01560b  windows/alohacoinbki-qt.exe`
+`f95589657811bca217c993f558875cbcfe9239ac9e2580bc07cfef624c9f4701  windows/alohacoinbki-qt.exe`
 
 
 Download to your desired location on your hard drive and run the client software. 
