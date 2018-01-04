@@ -32,7 +32,7 @@ The new software will create a new AlohaCoinBKI configuration folder and a new w
 
 ## Aloha Coin BKI v0.1 users
 
-Your wallet.dat file contains the keys for your BKI coins. It is in the older "AlohaCoin" configuration folder, untouched. (this is not the folder you downloaded the software to)
+Your `wallet.dat` file contains the keys for your BKI coins. It is in the older "AlohaCoin" configuration folder, untouched. (this is not the folder you downloaded the software to)
 
 If you already have coin in the old wallet, you need to transfer them to the new software for use. If you do not have Aloha Coin yet, you may skip these instructions. 
 
