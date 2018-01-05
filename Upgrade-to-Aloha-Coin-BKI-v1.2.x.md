@@ -21,7 +21,7 @@ sha256sum
 
 `320f1f4799d8633d3c39cde80e8c1466e718055613a97d9166533a22baf4872c  linux/alohacoinbki-qt`
 `4538fa115cd3e9be19fe8939f91f01cc313d67426c67745cf81db286f58ca69b  linux/alohacoinbkid`
-`057530da2b47f0fd75bed91d9349f640b437c788226b22a8c88f6ba888918f88  mac/AlohaCoinBKI-Qt.dmg`
+`53011c5d2a261017322f7a5d0af6c5ccd9e6c4e3059eb07171cdef4f7a55c962  mac/AlohaCoinBKI-Qt.dmg`
 `795f73df3fb5f0ede056ae3e1eadcdbbd931e0aabf3650fabb34c2245de14e22  mac/alohacoinbkid`
 `f95589657811bca217c993f558875cbcfe9239ac9e2580bc07cfef624c9f4701  windows/alohacoinbki-qt.exe`
 
