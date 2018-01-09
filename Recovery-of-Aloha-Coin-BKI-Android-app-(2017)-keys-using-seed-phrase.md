@@ -1,6 +1,6 @@
-If the Aloha Coin BKI Android app doesn't work, the coin may be recovered from the seed phrase, because it conforms to the BIP44 specification. 
+If the Aloha Coin BKI Android app doesn't work, the coin may be recovered from the seed phrase, because it conforms to the [BIP44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki#change) specification. 
 
-The BIP32 Derivation path of the 2016 Aloha Coin Android app:
+The BIP32 Derivation path of the 2017 Aloha Coin Android app:
 
 Regular public addresses and private keys: 
 `m/44'/99'/0'/0`
