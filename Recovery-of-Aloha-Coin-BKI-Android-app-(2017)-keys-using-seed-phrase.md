@@ -5,7 +5,7 @@ The BIP32 Derivation path of the 2017 Aloha Coin Android app:
 Regular public addresses and private keys: 
 `m/44'/99'/0'/0`
 
-"Change" addresses and private keys: 
+["Change Addresses"](https://en.bitcoin.it/wiki/Change) and private keys: 
 `m/44'/99'/0'/1`
 
 It is possible to enter it in the tools and generate the same public/private key pairs as the android app. If imported one-by-one into a desktop wallet, the coins may be recovered and spent. 
